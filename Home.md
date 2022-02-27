@@ -8,5 +8,5 @@ Please note: the author only has access to a PowKiddy V90. Most information shou
 - Pocket Go
 - New BittBoy devices
 
-## Custom firmware
-Using custom software known as MiyooCFW is your first step towards a greatly improved experience.
+## 0. Custom firmware
+Using custom firmware known as MiyooCFW is your first step towards a greatly improved experience. [[Click here for more information.|Custom-firmware-(MiyooCFW)]]
