@@ -28,7 +28,7 @@ Y = 32
 #### SimpleMenu tips
 - In `main/.simplemenu/section_groups`, some emulator bindings might not be set correctly for your device. For example, for the PowKiddy V90, in `handhelds.ini` under `[GAME BOY ADVANCE]`, the `execs` property is set to `/mnt/emus/gpsp/gpsp`. Change this to `/mnt/emus/gpsp_rumble/gpsp_rumble.elf` since that's where the gpSP executable is by default on a MiyooCFW install.
 - Use the aforementioned `*.ini` files to set which emulators you'd like to show up in the SimpleMenu. Simple add or remove consoles from the `consoleList` at the top of the .ini file.
-- In the settings, you can enable autoboot to automatically boot into SimpleMenu.
+- In the settings, you can enable autoboot to automatically boot into SimpleMenu. You might also like / need to remove the boot logo from the MiyooCFW as described [here](https://github.com/rik-smeets/powkiddy-bittboy-wiki/wiki/Custom-firmware-(MiyooCFW)).
 
 #### SimpleMenu themes
 You can also customise SimpleMenu to your liking. Some examples:
