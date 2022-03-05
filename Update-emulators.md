@@ -9,3 +9,7 @@ Some of the emulators provided with MiyooCFW have newer versions available. This
 0. [Click here to view the latest gpSP release](https://github.com/rik-smeets/gpsp).
 0. Copy the `gpsp_rumble.elf` file from the folder matching your device brand (i.e. PowKiddy or Bittboy).
 0. Replace the existing `gpsp_rumble.elf` file in `main\emus\gpsp_rumble` with the downloaded version.
+
+## Picodrive (Megadrive / Genesis / Sega CD / Mega CD / 32X / SMS)
+0. [Click here to view the latest Picodrive release](https://github.com/irixxxx/picodrive/releases).
+0. Replace the existing `PicoDrive` file  in `main\emus\picodrive` with the downloaded version.
