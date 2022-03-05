@@ -33,7 +33,7 @@ Y = 32
 #### SimpleMenu themes
 You can also customise SimpleMenu to your liking. Some examples:
 - [SimUI](https://github.com/dkodr/SimUI), based on the TrimUI Model S's MinUI
-- More themes can be found over at [Retro Game Corp's guide repository](https://retrogamecorps.com/2020/08/19/guide-simplemenu-on-the-rg350/#Repository).
+- More themes can be found over at [Retro Game Corps' guide repository](https://retrogamecorps.com/2020/08/19/guide-simplemenu-on-the-rg350/#Repository).
 
 ##### Installing a SimpleMenu theme
 - Extract the downloaded theme to `.simplemenu/themes/320x240/`.
